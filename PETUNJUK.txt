@@ -1,0 +1,9 @@
+JOURNIO V12 — PWA & OFFLINE MODE
+
+1. Upload semua isi folder ini ke satu folder hosting HTTPS (misalnya root GitHub Pages).
+2. Pastikan journio_v12.html, manifest.webmanifest, sw.js, dan folder icons berada pada lokasi yang sama seperti paket ini.
+3. Buka https://domain-anda/journio_v12.html menggunakan Chrome Android.
+4. Tunggu Service Worker terpasang saat online. Tombol Pasang akan muncul jika browser mendukung prompt instalasi.
+5. Setelah aplikasi pernah dibuka online dan cache selesai, coba mode pesawat lalu buka JOURNIO dari ikon layar utama.
+
+Catatan: PWA offline menyimpan app shell; data tetap disimpan lokal di browser. Auto Backup V11 tetap memakai IndexedDB pada browser/perangkat yang sama. PWA tidak menyinkronkan data antarperangkat. Perubahan file aplikasi berikutnya mungkin perlu dibuka online sekali agar cache diperbarui.
