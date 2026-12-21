@@ -1,1 +1,2 @@
-JOURNIO V14 — Upload seluruh isi paket ke root repository GitHub Pages dan replace file lama. Jangan hapus data browser. V14 hanya merapikan tampilan My Trips dan Itinerary; struktur data dan fitur tetap dari V13.
+JOURNIO V15 — Complete UI/UX Redesign
+Upload seluruh isi paket ke root repository GitHub Pages dan replace index.html serta sw.js. Tambahkan journio_v15.html. Pertahankan file lama sebagai cadangan. Jangan hapus data browser atau uninstall aplikasi. Setelah commit, buka website dan uji data lama, fitur utama, backup/restore, lalu mode offline.
