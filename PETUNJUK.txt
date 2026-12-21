@@ -1,2 +1,2 @@
-JOURNIO V15 — Complete UI/UX Redesign
-Upload seluruh isi paket ke root repository GitHub Pages dan replace index.html serta sw.js. Tambahkan journio_v15.html. Pertahankan file lama sebagai cadangan. Jangan hapus data browser atau uninstall aplikasi. Setelah commit, buka website dan uji data lama, fitur utama, backup/restore, lalu mode offline.
+JOURNIO V15.1 — UI/UX refinement
+Upload seluruh isi paket ke root repository GitHub Pages. Timpa index.html dan sw.js, tambahkan journio_v15.html, pertahankan manifest.webmanifest dan folder icons. Jangan hapus file versi lama.
