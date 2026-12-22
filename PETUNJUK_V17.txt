@@ -1,0 +1,29 @@
+JOURGO V17 — TRAVEL PLANNING EXPERIENCE
+
+Fokus pembaruan:
+- Itinerary disusun sebagai timeline harian berdasarkan tanggal dan jam.
+- Destinasi ditampilkan sebagai kartu informatif dengan status kunjungan.
+- Foto destinasi tetap maksimal 4 foto dan tetap mendukung Photo Viewer.
+- Informasi estimasi dan biaya aktual tetap terhubung ke alur lama.
+- Akses Edit, Hapus, Foto, Maps, dan centang kunjungan tetap memakai aksi lama.
+- Ringkasan anggaran dan progress perjalanan ditata ulang.
+- Tampilan desktop dan layar mobile dioptimalkan.
+
+FILE UNTUK DEPLOY:
+1. index.html
+2. journio_v15.html
+3. sw.js
+
+Pertahankan file/folder berikut dari repository:
+- manifest.webmanifest
+- icons/
+
+PENTING:
+- Buat salinan/backup file V16.2 sebelum replace.
+- Upload tiga file deploy di atas ke root repository GitHub Pages.
+- Jangan hapus versi lama.
+- Jangan clear data browser, uninstall PWA, atau menghapus storage/database.
+- Database key 'journio-v1' dan struktur data lama dipertahankan.
+- Setelah deployment, buka JOURGO dan uji itinerary, foto, biaya aktual, wallet, serta offline.
+
+Catatan: pemeriksaan sintaks JavaScript dan Service Worker berhasil. Tetap lakukan pengujian fungsi langsung di perangkat sebelum menganggap rilis final.
