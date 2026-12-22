@@ -1,0 +1,26 @@
+JOURGO V16 — UI/UX EVOLUTION (BETA REVIEW PACKAGE)
+
+Perubahan utama:
+- Home disusun ulang dengan Current Journey sebagai fokus utama.
+- Shortcut fitur dibuat lebih mudah ditemukan.
+- Ringkasan trip dan daftar perjalanan ditata ulang.
+- Trip Workspace memiliki navigasi ringkas dan hierarki informasi baru.
+- Dashboard trip menampilkan ringkasan anggaran, progress destinasi, dan riwayat kunjungan.
+- Identitas Warm Ivory / Graphite / Sage / Stone tetap dipertahankan.
+
+File:
+- index.html: entry point utama GitHub Pages.
+- journio_v15.html: salinan identik untuk kompatibilitas dan rollback flow lama.
+- sw.js: cache version diperbarui untuk UI Evolution dan precache logo JOURGO yang valid.
+- manifest.webmanifest dan folder icons: dipertahankan.
+
+PENTING:
+1. Ini paket review/beta. Jangan deploy sebelum pengujian pada perangkat pengguna.
+2. Jangan hapus atau reset data browser, IndexedDB, localStorage, atau PWA.
+3. Database key 'journio-v1' dan key penyimpanan lama tetap dipertahankan.
+4. Simpan salinan file versi live sebelum replace.
+5. Setelah deploy, lakukan hard refresh / tutup-buka PWA agar service worker versi baru aktif. Jangan clear site data.
+6. Uji Home, My Trips, Trip Workspace, Itinerary, Wallet, Calendar, Memories, Persiapan, Timeline, foto, Backup/Restore, Auto Backup, online/offline.
+
+Catatan:
+- Belum ada integrasi live map, booking, cuaca live, atau kolaborasi. Tidak dibuat kontrol palsu untuk fitur tersebut.
