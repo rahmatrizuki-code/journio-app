@@ -1,0 +1,32 @@
+JOURGO V17.1 — ITINERARY WORKSPACE REFINEMENT
+
+PERUBAHAN
+1. Menyisakan satu tombol tambah destinasi: “＋ Tambah Destinasi” di sebelah kanan judul Itinerary perjalanan.
+2. Menghapus tombol tambah destinasi duplikat dari header Trip Itinerary.
+3. Menghapus tombol tambah duplikat dari empty state; tombol utama tetap tersedia di heading Itinerary.
+4. Menghapus kartu ringkasan DESTINATIONS dari panel samping.
+5. Mempertahankan kartu Progress Perjalanan dan Budget Overview.
+6. Tidak menghapus fungsi, data, atau pengelolaan destinasi.
+
+FILE DEPLOY
+- index.html
+- journio_v15.html
+- sw.js
+
+PERTAHANKAN
+- manifest.webmanifest
+- folder icons beserta seluruh isinya
+
+CARA PEMASANGAN
+1. Simpan backup file V17 yang sedang digunakan.
+2. Ekstrak ZIP ini.
+3. Upload dan replace index.html, journio_v15.html, dan sw.js di root repository GitHub.
+4. Jangan hapus atau mengganti manifest.webmanifest dan folder icons.
+5. Tunggu GitHub Pages selesai deploy, lalu buka ulang JOURGO.
+6. Jangan clear data browser atau uninstall PWA.
+
+PENGUJIAN
+- Pastikan hanya ada satu tombol “Tambah Destinasi” pada halaman Itinerary.
+- Pastikan tombol membuka form tambah destinasi dan penyimpanan tetap berjalan.
+- Pastikan kartu Progress Perjalanan dan Budget Overview tetap tampil.
+- Pastikan data trip, foto, biaya aktual, Virtual Wallet, backup/restore, dan offline tetap tersedia.
