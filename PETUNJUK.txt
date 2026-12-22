@@ -3,3 +3,6 @@ JOURGO V15.2 — FASE 1 REFINEMENT
 Upload/replace index.html, journio_v15.html, sw.js, manifest.webmanifest, dan seluruh file di folder icons ke root repository (file icons tetap berada di folder icons). Jangan hapus versi lama atau menghapus data browser.
 
 Pembaruan: brand JOURGO, logo baru, launch screen, ikon PWA, dan galeri maksimal 4 foto per destinasi. Database dan key penyimpanan lama dipertahankan agar data JOURNIO tetap terbaca. Backup JOURNIO lama tetap dapat dipulihkan.
+
+
+JOURGO V15.2 PHOTO HOTFIX: memperbaiki pemrosesan multi-file foto destinasi. File input.files sekarang dibaca dengan benar; tombol menampilkan status proses; kegagalan penyimpanan membatalkan perubahan parsial. Database lama tetap dipertahankan.
