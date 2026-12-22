@@ -6,3 +6,7 @@ Pembaruan: brand JOURGO, logo baru, launch screen, ikon PWA, dan galeri maksimal
 
 
 JOURGO V15.2 PHOTO HOTFIX: memperbaiki pemrosesan multi-file foto destinasi. File input.files sekarang dibaca dengan benar; tombol menampilkan status proses; kegagalan penyimpanan membatalkan perubahan parsial. Database lama tetap dipertahankan.
+
+
+JOURGO PHOTO VIEWER UPDATE
+Foto pada Itinerary/destinasi, Memories, Travel Timeline, dan hasil foto Kalender dapat diketuk untuk membuka tampilan foto penuh. Mendukung pinch-to-zoom hingga 5x, geser foto saat diperbesar, double-tap untuk zoom cepat, tombol kembali, tombol Escape, dan tombol Back Android melalui riwayat browser.
