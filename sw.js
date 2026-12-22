@@ -1,4 +1,4 @@
-const CACHE_NAME='journio-v16-ui-evolution-v1';
+const CACHE_NAME='journio-v16-1-ui-refinement-v1';
 const APP_URL=new URL('./index.html',self.registration.scope).href;
 const CORE=[APP_URL,new URL('./journio_v15.html',self.registration.scope).href,new URL('./manifest.webmanifest',self.registration.scope).href,new URL('./icons/icon-192.png',self.registration.scope).href,new URL('./icons/icon-512.png',self.registration.scope).href,new URL('./icons/icon-512-maskable.png',self.registration.scope).href,new URL('./icons/jourgo-logo.png',self.registration.scope).href];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()))});

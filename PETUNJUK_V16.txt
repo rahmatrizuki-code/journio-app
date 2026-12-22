@@ -1,26 +1,29 @@
-JOURGO V16 — UI/UX EVOLUTION (BETA REVIEW PACKAGE)
+JOURGO V16.1 — UI/UX REFINEMENT (BETA REVIEW PACKAGE)
 
-Perubahan utama:
-- Home disusun ulang dengan Current Journey sebagai fokus utama.
-- Shortcut fitur dibuat lebih mudah ditemukan.
-- Ringkasan trip dan daftar perjalanan ditata ulang.
-- Trip Workspace memiliki navigasi ringkas dan hierarki informasi baru.
-- Dashboard trip menampilkan ringkasan anggaran, progress destinasi, dan riwayat kunjungan.
+Fokus perubahan:
+- Home V16 dipertahankan dengan Current Journey sebagai fokus utama.
+- My Trips dipisahkan dari pengelolaan itinerary: halaman My Trips kini menjadi tempat memilih dan mengelola perjalanan.
+- Kartu trip terpilih dibuat lebih compact; area cover kosong besar dihilangkan dan diganti visual ringkas.
+- Aksi utama diarahkan ke Trip Workspace melalui tombol “Buka workspace”.
+- Daftar perjalanan lain ditampilkan dalam daftar ringkas saat pengguna memilih “Ganti trip/Lihat semua trip”.
+- Navigasi Trip Workspace ditata menjadi grid 4 kolom agar seluruh menu terlihat di layar Android tanpa tab terpotong.
+- Trip Workspace tetap menjadi pusat pengelolaan Overview, Itinerary, Wallet, Persiapan, Kalender, Memories, dan Timeline.
 - Identitas Warm Ivory / Graphite / Sage / Stone tetap dipertahankan.
 
 File:
 - index.html: entry point utama GitHub Pages.
-- journio_v15.html: salinan identik untuk kompatibilitas dan rollback flow lama.
-- sw.js: cache version diperbarui untuk UI Evolution dan precache logo JOURGO yang valid.
+- journio_v15.html: salinan identik.
+- sw.js: cache version dinaikkan untuk V16.1.
 - manifest.webmanifest dan folder icons: dipertahankan.
 
 PENTING:
-1. Ini paket review/beta. Jangan deploy sebelum pengujian pada perangkat pengguna.
+1. Ini paket beta untuk diuji. Simpan salinan file live sebelum replace.
 2. Jangan hapus atau reset data browser, IndexedDB, localStorage, atau PWA.
 3. Database key 'journio-v1' dan key penyimpanan lama tetap dipertahankan.
-4. Simpan salinan file versi live sebelum replace.
-5. Setelah deploy, lakukan hard refresh / tutup-buka PWA agar service worker versi baru aktif. Jangan clear site data.
-6. Uji Home, My Trips, Trip Workspace, Itinerary, Wallet, Calendar, Memories, Persiapan, Timeline, foto, Backup/Restore, Auto Backup, online/offline.
+4. Upload/replace index.html, journio_v15.html, sw.js di root repository. Pertahankan manifest.webmanifest dan folder icons.
+5. Setelah deploy, tunggu GitHub Pages selesai memperbarui, lalu tutup-buka PWA atau refresh halaman. Jangan clear site data.
+6. Uji: Home, My Trips, pemilihan trip, Buka workspace, Ganti trip, Edit trip, Hapus trip, semua menu navigasi workspace, Itinerary, Wallet, Calendar, Memories, Persiapan, Timeline, foto, Backup/Restore, Auto Backup, serta online/offline.
 
 Catatan:
-- Belum ada integrasi live map, booking, cuaca live, atau kolaborasi. Tidak dibuat kontrol palsu untuk fitur tersebut.
+- Tidak ada integrasi live map, booking, cuaca live, atau kolaborasi yang ditambahkan.
+- Perubahan ini berfokus pada hierarki dan tata letak UI; fungsi dan penyimpanan lama dipertahankan.
