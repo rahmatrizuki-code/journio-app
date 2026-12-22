@@ -1,4 +1,4 @@
-const CACHE_NAME='jourgo-v17-1-itinerary-refinement';
+const CACHE_NAME='jourgo-v17.2-1-itinerary-refinement';
 const APP_URL=new URL('./index.html',self.registration.scope).href;
 const CORE=[APP_URL,new URL('./journio_v15.html',self.registration.scope).href,new URL('./manifest.webmanifest',self.registration.scope).href,new URL('./icons/icon-192.png',self.registration.scope).href,new URL('./icons/icon-512.png',self.registration.scope).href,new URL('./icons/icon-512-maskable.png',self.registration.scope).href];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()))});

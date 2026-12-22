@@ -1,0 +1,29 @@
+JOURGO V17.2 — CALENDAR & MEMORIES REFINEMENT
+
+File yang disertakan:
+- index.html
+- journio_v15.html
+- sw.js
+- manifest.webmanifest
+- icons/ (pertahankan seluruh file ikon)
+
+PERUBAHAN:
+1. Kalender memiliki indikator visual terpisah untuk jadwal perjalanan dan foto.
+2. Hari ini dapat dipilih melalui tombol Hari ini.
+3. Saat tanggal dipilih, kalender menampilkan agenda destinasi beserta jam/status dan Memories foto pada tanggal tersebut.
+4. Tampilan kalender dan galeri Memories dirapikan agar lebih konsisten, responsif, dan nyaman dibaca.
+5. Photo Viewer tetap menggunakan mekanisme lama.
+
+PEMASANGAN:
+1. Buat backup V17.1 terlebih dahulu.
+2. Ekstrak ZIP.
+3. Replace index.html, journio_v15.html, dan sw.js pada root repository GitHub Pages.
+4. Pertahankan manifest.webmanifest dan folder icons.
+5. Tunggu deployment selesai lalu buka ulang JOURGO.
+6. Jangan hapus data browser, localStorage, IndexedDB, atau uninstall PWA.
+
+CATATAN DATA:
+- Tidak ada perubahan skema database atau storage key.
+- Tidak ada migrasi data.
+- Data trip, destinasi, transaksi, foto, backup, dan pengaturan tetap menggunakan struktur sebelumnya.
+- Tetap lakukan pengujian langsung setelah deployment, terutama navigasi kalender, agenda tanggal, Memories, dan Photo Viewer.
