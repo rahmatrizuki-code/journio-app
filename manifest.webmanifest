@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
-  "name": "JOURNIO — Your Travel Space",
-  "short_name": "JOURNIO",
+  "name": "JOURGO — Your Travel Space",
+  "short_name": "JOURGO",
   "description": "Personal travel planner, itinerary, budget, and memories.",
   "lang": "id",
   "start_url": "./index.html",

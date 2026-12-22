@@ -1,6 +1,6 @@
-const CACHE_NAME='journio-v15-1-hotfix-shell-v2';
+const CACHE_NAME='journio-v15-2-jourgo-brand';
 const APP_URL=new URL('./index.html',self.registration.scope).href;
-const CORE=[APP_URL,new URL('./journio_v15.html',self.registration.scope).href,new URL('./manifest.webmanifest',self.registration.scope).href,new URL('./icons/icon-192.png',self.registration.scope).href,new URL('./icons/icon-512.png',self.registration.scope).href,new URL('./icons/icon-512-maskable.png',self.registration.scope).href];
+const CORE=[APP_URL,new URL('./journio_v15.html',self.registration.scope).href,new URL('./manifest.webmanifest',self.registration.scope).href,new URL('./icons/icon-192.png',self.registration.scope).href,new URL('./icons/icon-512.png',self.registration.scope).href,new URL('./icons/icon-512-maskable.png',self.registration.scope).href,new URL('./icons/jourgo-logo.png',self.registration.scope).href];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('journio-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',event=>{const req=event.request;if(req.method!=='GET')return;const url=new URL(req.url);if(url.origin!==self.location.origin)return;
