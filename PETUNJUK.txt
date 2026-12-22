@@ -10,3 +10,7 @@ JOURGO V15.2 PHOTO HOTFIX: memperbaiki pemrosesan multi-file foto destinasi. Fil
 
 JOURGO PHOTO VIEWER UPDATE
 Foto pada Itinerary/destinasi, Memories, Travel Timeline, dan hasil foto Kalender dapat diketuk untuk membuka tampilan foto penuh. Mendukung pinch-to-zoom hingga 5x, geser foto saat diperbesar, double-tap untuk zoom cepat, tombol kembali, tombol Escape, dan tombol Back Android melalui riwayat browser.
+
+
+PHOTO VIEWER CLICK HOTFIX
+Perbaikan pemicu buka foto: menggunakan event delegation pada area konten utama agar foto yang dirender ulang tetap merespons ketukan. Cache Service Worker dinaikkan ke v4.
