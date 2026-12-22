@@ -1,0 +1,29 @@
+JOURGO V16.2 — VISUAL CONSISTENCY & COMPONENT REFINEMENT
+
+Isi paket:
+- index.html
+- journio_v15.html
+- sw.js
+- manifest.webmanifest
+- icons/
+
+Fokus pembaruan:
+- Penyempurnaan konsistensi kartu, tombol, heading, dan jarak.
+- Penyempurnaan My Trips dan kartu trip terpilih.
+- Optimalisasi Trip Workspace: metrik, progress, Money Control, dan riwayat kunjungan.
+- Perapian responsivitas mobile dan desktop.
+- Penambahan indikator focus keyboard.
+
+Kompatibilitas data:
+- Database tetap menggunakan key journio-v1.
+- Tidak ada migrasi atau penghapusan data.
+- Struktur data perjalanan, foto, wallet, trash, dan backup tetap dipertahankan.
+
+Pemasangan:
+1. Simpan salinan file live saat ini sebagai rollback.
+2. Upload/replace index.html, journio_v15.html, dan sw.js di root repository.
+3. Pertahankan manifest.webmanifest dan folder icons.
+4. Tunggu GitHub Pages selesai deploy, lalu refresh aplikasi.
+5. Jangan clear data browser atau uninstall PWA.
+
+Catatan: perubahan ini berupa refinement CSS dan cache version; tetap lakukan regression test pada Android, offline, foto, wallet, trash, serta Backup/Restore.

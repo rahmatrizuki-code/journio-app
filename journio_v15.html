@@ -208,6 +208,89 @@ input,select,textarea,.field input,.field select,.field textarea{border:1px soli
 @media(max-width:760px){.trips-intro{align-items:flex-start}.trips-intro>.btn{padding:10px 12px;font-size:11px}.tripfocus-compact{grid-template-columns:76px minmax(0,1fr)}.tripfocus-compact .tripfocus-visual{font-size:27px}.tripfocus-compact .tripfocusbody{padding:13px!important}.tripfocus-compact .tripfocusbody h2{font-size:20px!important}.tripfocus-compact .tripfocusactions{gap:6px}.tripfocus-compact .tripfocusactions .btn{font-size:10px;padding:9px 7px}.trip-list-panel{padding:12px}.workspace-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.workspace-nav button{gap:4px;flex-direction:column;padding:8px 3px;font-size:9px}.workspace-nav button span{font-size:15px}}
 @media(max-width:380px){.tripfocus-compact{grid-template-columns:58px minmax(0,1fr)}.tripfocus-compact .tripfocus-summary{gap:6px 10px}.tripfocus-compact .tripfocusactions .btn{font-size:9px}.workspace-nav{gap:5px}.workspace-nav button{font-size:8px}}
 
+
+/* JOURGO V16.2 — Visual consistency & component refinement */
+:root{--radius-card:18px}
+button,a,input,select,textarea{ -webkit-tap-highlight-color:transparent }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid color-mix(in srgb,var(--green) 48%,transparent);outline-offset:2px}
+.card,.tripitem,.tripfocus-compact,.trip-list-panel,.workspace-metrics section,.home-stats article,.home-shortcut-grid button{transition:border-color .18s ease,box-shadow .18s ease}
+.home-current{padding:clamp(19px,3vw,25px)}
+.home-current h2{margin-top:13px}
+.home-current p{margin-bottom:17px}
+.home-shortcuts,.home-overview,.home-trip-list{margin-top:24px}
+.home-shortcut-grid button{min-height:112px;justify-content:flex-start}
+.home-shortcut-grid button:hover,.tripitem:hover,.workspace-metrics section:hover{border-color:color-mix(in srgb,var(--green) 35%,var(--line))}
+.home-stats article{min-height:66px}
+.tripfocus-compact{grid-template-columns:88px minmax(0,1fr);border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--paper);box-shadow:var(--shadow)}
+.tripfocus-compact .tripfocus-visual{min-height:100%;background:linear-gradient(145deg,#dce9df,#b8d0c0);font-size:32px}
+.tripfocus-compact .tripfocusbody{padding:17px!important}
+.tripfocus-compact .tripfocusbody h2{margin:7px 0 4px}
+.tripfocus-compact .tripfocusactions .btn{min-height:40px}
+.trip-list-panel{margin-top:18px;border:1px solid var(--line);border-radius:19px;background:var(--paper);padding:17px}
+.trip-list-row{border-radius:14px;transition:background .18s ease,border-color .18s ease}
+.trip-list-row.selected{background:var(--mint);border-color:color-mix(in srgb,var(--green) 45%,var(--line))}
+.workspace-topline{min-height:28px}
+.workspace-nav{gap:7px;padding-bottom:10px;margin-bottom:17px}
+.workspace-nav button{min-height:43px;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.workspace-heading{margin:7px 0 15px}
+.workspace-heading h1{margin:3px 0 4px}
+.workspace-hero{min-height:164px;padding:21px 24px;position:relative}
+.workspace-hero-copy{min-width:0;position:relative;z-index:1}
+.workspace-hero-meta{margin:13px 0}
+.workspace-hero .home-primary{min-height:36px}
+.workspace-section-title{margin:21px 0 11px}
+.workspace-metrics{gap:9px;margin-bottom:13px}
+.workspace-metrics section{padding:13px 14px;min-height:91px;display:flex;flex-direction:column;justify-content:center}
+.workspace-metrics small{font-size:9px;letter-spacing:.055em;font-weight:750;line-height:1.35}
+.workspace-metrics b{font-variant-numeric:tabular-nums;line-height:1.2;margin:7px 0 3px}
+.workspace-metrics span{font-size:9px;line-height:1.35}
+.workspace-two-col{gap:11px}
+.workspace-progress-card,.workspace-budget-card{padding:17px}
+.workspace-progress-card .workspace-section-title,.workspace-budget-card .workspace-section-title{margin:0 0 13px}
+.workspace-progress-card .home-progress{height:7px}
+.workspace-progress-card p{line-height:1.5}
+.workspace-budget-card .actions{display:flex;flex-wrap:wrap}
+.workspace-visits{margin-top:22px;padding-bottom:12px}
+.workspace-visit-row{min-height:52px}
+.workspace-visit-row:last-child{border-bottom:0}
+.tripgrid{gap:12px}
+.tripitem{border-radius:17px}
+.tripbody{padding:13px 14px}
+.tripcardactions{display:flex;gap:8px;align-items:center}
+.tripcardactions .btn:first-child{flex:1}
+@media(max-width:760px){
+ .home-shortcut-grid button{min-height:104px}
+ .workspace-nav{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ .workspace-nav button{min-height:54px;justify-content:center}
+ .workspace-hero{min-height:150px;padding:18px}
+ .workspace-metrics{gap:8px}
+ .workspace-metrics section{min-height:83px;padding:11px}
+ .workspace-two-col{grid-template-columns:1fr 1fr;gap:9px}
+ .workspace-progress-card,.workspace-budget-card{padding:13px}
+ .workspace-budget-card .actions{gap:6px}
+ .workspace-budget-card .actions .btn{padding:8px 9px;font-size:10px}
+ .workspace-visits{margin-top:19px}
+ .tripfocus-compact{grid-template-columns:70px minmax(0,1fr)}
+ .tripfocus-compact .tripfocus-visual{font-size:25px}
+ .tripfocus-compact .tripfocusbody{padding:13px!important}
+}
+@media(max-width:520px){
+ .workspace-two-col{grid-template-columns:1fr}
+ .workspace-progress-card,.workspace-budget-card{padding:15px}
+ .workspace-metrics section{min-height:78px}
+ .workspace-heading .btn{white-space:nowrap}
+ .home-stats article{align-items:flex-start;flex-direction:column;gap:6px}
+ .tripfocus-compact{grid-template-columns:58px minmax(0,1fr)}
+ .tripfocus-compact .tripfocusactions{grid-template-columns:1fr 1fr}
+}
+@media(max-width:380px){
+ .workspace-nav button{font-size:8px;min-height:50px}
+ .workspace-metrics small{font-size:8px}
+ .workspace-metrics b{font-size:14px}
+ .tripfocus-compact .tripfocus-summary{font-size:9px}
+ .home-shortcut-grid button{min-height:98px}
+}
+
 </style></head><body><div class="launch-screen" id="launchScreen" aria-label="JOURGO sedang dibuka"><div class="launch-inner"><img src="./icons/jourgo-logo.png" alt="JOURGO"><strong>JOURGO</strong><small>YOUR JOURNEY, PERFECTLY PLANNED.</small></div></div><div class="app"><header class="top"><div class="brand"><img class="brand-logo" src="./icons/jourgo-logo.png" alt="Logo JOURGO"><div><b>JOURGO</b><small>YOUR JOURNEY, PERFECTLY PLANNED.</small></div></div><div class="topright"><div class="datebox" style="text-align:right"><b id="clock"></b><br><small id="today"></small></div><div class="pwa-tools"><span id="connectionStatus" class="connection-pill" role="status" aria-live="polite">Online</span></div><button class="iconbtn" id="menuBtn" aria-label="Pengaturan">⋮</button></div></header><div id="offlineNote" class="offline-note" role="status">Kamu sedang offline. Data perjalanan yang tersimpan di perangkat tetap bisa dibuka.</div><div id="menu" class="menu" hidden><button data-act="settings">⚙️　Pengaturan</button><button data-act="theme">◐　Ganti mode</button><button id="installAppBtn" class="install-btn menu-install" type="button">＋ Pasang JOURGO</button><div class="themechoices" style="padding:5px 9px 9px"><button type="button" class="themechip" data-menu-theme="green" aria-label="Tema green" style="background:#236b4e"></button><button type="button" class="themechip" data-menu-theme="ocean" aria-label="Tema ocean" style="background:#28718a"></button><button type="button" class="themechip" data-menu-theme="lavender" aria-label="Tema lavender" style="background:#76539a"></button><button type="button" class="themechip" data-menu-theme="sunset" aria-label="Tema sunset" style="background:#b66a42"></button><button type="button" class="themechip" data-menu-theme="rose" aria-label="Tema rose" style="background:#a64f70"></button></div></div><main class="main" id="main"></main></div><div id="photoViewer" class="photo-viewer" hidden aria-modal="true" role="dialog" aria-label="Tampilan foto ukuran penuh"><button type="button" class="photo-viewer-back" id="photoViewerBack" aria-label="Kembali">←</button><img id="photoViewerImage" class="photo-viewer-image" alt="Foto ukuran penuh"><div class="photo-viewer-hint">Cubit untuk memperbesar · Geser untuk melihat</div></div><div id="toast" class="toast"></div>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],DB='journio-v1';let d=JSON.parse(localStorage.getItem(DB)||'null')||{trips:[],tx:[],checks:[],photos:[],active:null},page='home',month=new Date().getMonth(),year=new Date().getFullYear(),tripPickerOpen=false,calendarSelectedDate='';d.trips.forEach(t=>{t.stops=t.stops||[]});d.preps=d.preps||d.checks||[];d.trash=d.trash||[];d.profile=d.profile||{name:'Traveler',tagline:'Collect moments, not things.'};d.cash=d.cash||{};d.active=d.active||(d.trips[0]&&d.trips[0].id)||null;const TRASH_TTL=90*24*60*60*1000;function purgeExpiredTrips(){let now=Date.now(),expired=d.trash.filter(z=>now-(+z.deletedAt||0)>=TRASH_TTL);if(!expired.length)return;let ids=new Set(expired.map(z=>z.trip.id));d.trash=d.trash.filter(z=>!ids.has(z.trip.id));d.tx=d.tx.filter(x=>!ids.has(x.trip));d.photos=d.photos.filter(x=>!ids.has(x.tripId));expired.forEach(z=>delete d.cash[z.trip.id]);save()}let dark=localStorage.getItem('journio-theme')==='dark',memoriesFilterOpen=false,photoCalendarOpen=false,photoCalMonth=new Date().getMonth(),photoCalYear=new Date().getFullYear(),memoriesFilters={trip:'',stop:'',fromDate:'',toDate:'',fromTime:'',toTime:'',exactDate:''};document.body.classList.toggle('dark',dark);document.body.dataset.theme=localStorage.getItem('journio-color-theme')||'green';
