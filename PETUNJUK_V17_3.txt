@@ -1,0 +1,35 @@
+JOURGO V17.3 — WALLET & PREPARATION REFINEMENT
+
+SUMBER
+Dikembangkan dari JOURGO V17.2 Calendar & Memories Refinement.
+
+PERUBAHAN PERSIAPAN
+1. Checklist persiapan dipisahkan per trip. Setiap trip memiliki item dan progres masing-masing.
+2. Checklist lama (d.preps / d.checks) dimigrasikan satu kali ke trip aktif saat aplikasi pertama kali membuka V17.3. Data lama tidak dihapus. Jika belum ada trip aktif, data lama tetap tersimpan dan tidak dipindahkan.
+3. Item checklist dapat ditambah, diedit, dihapus, dan ditandai selesai.
+4. Pengguna dapat menyimpan checklist trip sebagai template dengan nama sendiri.
+5. Template dapat digunakan berulang kali. Penggunaan template menyalin item ke checklist trip; perubahan salinan tidak mengubah template.
+6. Edit template tidak mengubah checklist trip yang sebelumnya sudah dibuat.
+7. Checklist trip tetap tersedia saat trip masuk Sampah dan kembali saat trip dipulihkan. Checklist dihapus hanya ketika trip dihapus permanen atau masa Sampah berakhir.
+
+VIRTUAL WALLET
+1. Mempertahankan riwayat transaksi dan penyesuaian saldo langsung yang sudah ada.
+2. Penyesuaian saldo tetap tersimpan terpisah dari transaksi dan termasuk dalam backup.
+
+PEMASANGAN
+1. Buat backup JOURGO dari menu Pengaturan > Backup & pemulihan data.
+2. Ekstrak ZIP.
+3. Replace index.html, journio_v15.html, dan sw.js di root repository GitHub Pages.
+4. Pertahankan manifest.webmanifest dan folder icons.
+5. Tunggu deployment selesai, lalu buka ulang PWA / situs.
+6. Jangan hapus data browser, localStorage, IndexedDB, atau uninstall PWA untuk proses pembaruan ini.
+
+PENGUJIAN WAJIB
+- Pastikan daftar trip, itinerary, transaksi, foto, kalender, Memories, dan wallet lama tetap ada.
+- Buat Trip A dan Trip B, lalu pastikan checklist dan progres keduanya terpisah.
+- Simpan template dari Trip A, gunakan pada Trip B, lalu edit item Trip B dan pastikan template tidak berubah.
+- Masukkan Trip A ke Sampah, pulihkan, dan pastikan checklist kembali utuh.
+- Uji backup manual dan Auto Backup.
+
+CATATAN
+Storage key database tetap 'journio-v1' untuk menjaga kompatibilitas data. Perubahan menggunakan struktur tambahan prepsByTrip dan prepTemplates di objek database yang sama.
